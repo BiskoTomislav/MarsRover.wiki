@@ -39,4 +39,4 @@ If we continue to move rover out of satellite image we will lose image of a rove
 
 ![No image](https://github.com/BiskoTomislav/MarsRover/blob/master/SignalLost.PNG?raw=true)
 
-However, our rover still recives our commands, and we can get it back to the area where signal has good strength.
+However, our rover still recives our commands and we can get it back to the area where image signal has good strength.
